@@ -1,0 +1,21 @@
+# Alternative requirements file for Windows if psycopg2 fails
+# Use this if you encounter build errors with psycopg2
+
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+sqlalchemy==2.0.23
+# For Windows, try installing psycopg2-binary from a pre-built wheel
+# Or use SQLite for development (no installation needed)
+# psycopg2-binary==2.9.9
+pydantic==2.5.0
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+alembic==1.12.1
+python-multipart==0.0.6
+
+# Note: If psycopg2-binary fails, you can:
+# 1. Install Visual C++ Build Tools: https://visualstudio.microsoft.com/visual-cpp-build-tools/
+# 2. Or use SQLite for development (change DATABASE_URL to sqlite:///./leads.db)
+# 3. Or install PostgreSQL and use psycopg2 (not binary version)
+
+
